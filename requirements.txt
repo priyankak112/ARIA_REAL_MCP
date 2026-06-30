@@ -1,0 +1,25 @@
+langgraph
+langchain
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+pypdf
+sentence-transformers
+google-generativeai
+chromadb
+python-dotenv
+mcp
+langchain-mcp-adapters
+pydantic
+mermaid-py
+streamlit>=1.28.0
+streamlit-chat
+streamlit-option-menu
+
+# Local run instructions:
+# pip install -r requirements.txt
+# streamlit run streamlit_app_pro.py
+# Test cases:
+# - Knowledge query: What is the leave policy?
+# - IT complaint query: My laptop is not working and I cannot access VPN.
+# - Human escalation query: I am very unhappy and I want to speak to HR immediately.
